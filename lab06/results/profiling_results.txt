@@ -1,0 +1,13 @@
+Task 2: One-Epoch Training Profile
+
+Batches processed: 430
+Expected batches: 430
+
+data_loading: 11961.79 ms (64.45%)
+forward_pass: 2863.55 ms (15.43%)
+backward_pass: 3305.60 ms (17.81%)
+optimizer_step: 427.83 ms (2.31%)
+
+Total measured time: 18558.78 ms
+
+PyTorch profiler was applied to the first batch.

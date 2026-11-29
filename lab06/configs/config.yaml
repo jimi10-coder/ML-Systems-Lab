@@ -1,0 +1,29 @@
+# Experiment settings
+experiment:
+  name: "Lab06_FashionMNIST_CNN"
+  seed: 42
+
+# Dataset settings
+data:
+  root: "./data"
+  batch_size: 128
+  num_workers: 0
+
+# Model settings
+model:
+  name: "CNN"
+
+# Training settings
+training:
+  epochs: 5
+  learning_rate: 0.001
+  optimizer: "Adam"
+
+# Checkpoint settings
+checkpoint:
+  save_path: "lab06/checkpoints/best_model.pth"
+
+# MLflow settings
+mlflow:
+  experiment_name: "Lab06_CNN_Experiments"
+  tracking_uri: "./mlruns"

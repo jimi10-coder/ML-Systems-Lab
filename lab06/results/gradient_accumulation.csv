@@ -1,0 +1,3 @@
+batch_size,accumulation_steps,effective_batch_size,test_accuracy,test_loss
+256,1,256,88.74,0.3175484714031219
+64,4,256,88.82,0.3169577044010162

@@ -1,0 +1,7 @@
+optimizer,scheduler,epochs,final_test_accuracy,final_test_loss,final_learning_rate
+Adam,StepLR,10,90.26,0.2708032601807691,0.000125
+Adam,CosineAnnealingLR,10,90.23,0.26953669401663766,0.0
+Adam,ReduceLROnPlateau,10,90.63,0.2638316536440125,0.001
+SGD,StepLR,10,86.07,0.3939336987235878,0.000125
+SGD,CosineAnnealingLR,10,86.21,0.3914447824788999,0.0
+SGD,ReduceLROnPlateau,10,86.81,0.369809337809116,0.001
