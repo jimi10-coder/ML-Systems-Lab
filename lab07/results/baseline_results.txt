@@ -1,0 +1,5 @@
+OVERSIZED CNN BASELINE RESULTS
+Parameters: 1173194
+Test accuracy: 91.79%
+Model size: 4.48 MB
+Inference latency: 1.0607 ms

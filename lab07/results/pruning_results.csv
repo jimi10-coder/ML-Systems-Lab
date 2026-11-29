@@ -1,0 +1,13 @@
+method,target_sparsity,actual_sparsity,test_accuracy
+global,0,0.0,91.79
+global,0.25,0.25,92.2
+global,0.5,0.5,92.33
+global,0.75,0.75,92.47
+global,0.9,0.900000170550674,92.37
+global,0.95,0.949999658898652,92.37
+layerwise,0,0.0,91.79
+layerwise,0.25,0.25,92.05
+layerwise,0.5,0.5,92.63
+layerwise,0.75,0.75,92.52
+layerwise,0.9,0.8999993177973039,90.85
+layerwise,0.95,0.949999658898652,86.43

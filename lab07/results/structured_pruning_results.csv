@@ -1,0 +1,4 @@
+target_filter_sparsity,actual_filter_sparsity,test_accuracy
+0.1,0.10044642857142858,92.15
+0.25,0.25,91.87
+0.5,0.5,92.5
