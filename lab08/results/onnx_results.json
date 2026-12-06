@@ -1,0 +1,10 @@
+{
+    "ONNX Version": "1.23.2",
+    "ONNX Runtime Version": "1.32.0",
+    "Maximum Absolute Error": 2.1457672119140625e-06,
+    "Mean Absolute Error": 9.126961231231689e-07,
+    "Tolerance": 0.0001,
+    "Validation Passed": true,
+    "ONNX Latency (ms)": 0.5458160000004378,
+    "ONNX Size (MB)": 0.0038022994995117188
+}

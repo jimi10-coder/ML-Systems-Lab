@@ -1,0 +1,12 @@
+{
+    "project": "Adult Income Prediction",
+    "dataset": "UCI Adult (OpenML version 2)",
+    "model": "Logistic Regression",
+    "features": "Original features (baseline)",
+    "random_state": 42,
+    "test_size": 0.3,
+    "accuracy": 0.8539548215382515,
+    "f1_score": 0.6601016518424396,
+    "positive_class": ">50K",
+    "max_iterations": 1000
+}

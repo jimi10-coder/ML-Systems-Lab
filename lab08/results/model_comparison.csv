@@ -1,0 +1,8 @@
+model,accuracy,latency_ms,size_mb
+Baseline,91.79,1.0607,4.4796
+Pruned (Global 90%),92.37,0.8071,3.237
+Distilled,90.83,0.8666,0.3328
+Dynamic Quantization,91.8,1.1191,2.1824
+Static Quantization,91.91,4.2867,1.1391
+Pruned + Dynamic Quantization,92.35,1.4419,2.1818
+Distilled + Dynamic Quantization,90.84,0.8624,0.1176

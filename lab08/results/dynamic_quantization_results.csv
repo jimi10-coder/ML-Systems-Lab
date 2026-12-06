@@ -1,0 +1,3 @@
+Model,Backend,Accuracy (%),Latency (ms),Size (MB)
+Original,onednn,91.79,0.8036089999995966,4.4796953201293945
+Dynamic Quantization,onednn,91.8,1.1191460000009101,2.1824350357055664
